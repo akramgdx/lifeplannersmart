@@ -1,0 +1,16 @@
+{
+  "name": "Student Life Planner",
+  "short_name": "LifePlanner",
+  "description": "Personalized Academic, Health, and Daily Balance Platform for Students",
+  "start_url": "./index.php",
+  "display": "standalone",
+  "background_color": "#fefdfc",
+  "theme_color": "#e34432",
+  "icons": [
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
